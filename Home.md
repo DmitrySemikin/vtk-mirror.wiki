@@ -5,6 +5,8 @@
 This mirror repo was created to experiment with building VTK using GitHub actions
 to later use it as a dependency for another project, which uses VTK.
 
+It is planned to work with official releases. At the moment of writing it is VTK-9.0.1.
+
 
 ## Mirroring ##
 
