@@ -35,7 +35,7 @@ shows up one can use `--force` to overwrite local changes. I don't do it by defa
 to have a possibility to save changes, if I still need them.
 
 
-### Not nice solution with `--mirror` ###
+### Not suitable solution with `--mirror` ###
 
 Mirroring is done using local repo like this:
 
